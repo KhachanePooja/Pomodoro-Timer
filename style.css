@@ -1,0 +1,51 @@
+body{
+    display: flex;
+    justify-content: center;
+    padding: 150px;
+}
+.container{
+    margin: 0, auto;
+    width: 400px;
+    /* background-color:rgb(207, 74, 74); */
+    text-align: center;
+    padding: 20px;
+    font-family: "Roboto", sans-serif;
+   }
+     
+   .title{
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: #1c456f;
+
+   }
+   .timer{
+    font-size: 70px;
+    color:#2c3e50;
+
+   }
+   button{
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-transform:uppercase ;
+    color: rgb(171, 17, 61);
+    
+   }
+   button:hover{
+    opacity: 0.7;
+   }
+
+   
+  
+   #start{
+   background-color:#27ae60;
+   }
+   #stop{
+   background-color: #c0392b;
+   }
+   #resate{
+    background-color :#7f8c8d;
+   }
